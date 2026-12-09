@@ -1,4 +1,4 @@
-# Hướng dẫn dùng thử Muse Company v1.0.0
+# Hướng dẫn dùng thử Muse Company v1.1.0
 
 ## Mở trên Windows
 
@@ -36,6 +36,21 @@
 - **VPN:** panel trong Cài đặt cho toàn tool.
 - **Thư viện video & tiến trình:** lưới video với tiến trình từng video,
   lịch sử ghép video.
+- **Sky Content Creator:** cấu hình từng fanpage, quét thư mục tư liệu,
+  link mẫu/đối thủ, lập kế hoạch tuần 6 ý tưởng chọn 3 bài, tự đăng theo
+  chế độ đã chọn, lưu kho chống trùng.
+
+## Thử Sky Content Creator (chế độ thử, không đăng lên page thật)
+
+1. Mở menu **Sky Content Creator** → tab Cấu hình, thêm 1 fanpage test,
+   để nguyên chế độ thử.
+2. Thêm 1 thư mục tư liệu trên PC có vài ảnh/video rồi bấm **Quét ngay**,
+   quét lại lần nữa để kiểm tra không nhân đôi.
+3. Thêm 1 link bài mẫu và 1 link đối thủ (nếu có).
+4. Bấm **Tiến hành** ở Tổng quan → agent lập kế hoạch tuần: 6 ý tưởng,
+   chọn 3 bài, viết caption gắn đúng ảnh/video.
+5. Vào tab Lịch tuần, bấm từng bài xem caption, tư liệu gốc và lý do chọn.
+6. Bấm **Pause** trước giờ đăng → bài chờ không được gửi đi.
 
 ## Thêm tài khoản
 
