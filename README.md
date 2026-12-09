@@ -101,6 +101,34 @@ kênh / giai đoạn, tìm kiếm, panel Lịch sử ghép video, thêm video v�
 viện, bấm từng thẻ để cập nhật tiến trình, tải thumbnail và xem lịch sử
 riêng của video.
 
+## Sky Content Creator (v1.1.0)
+
+Menu **Sky Content Creator** (ngay sau Hồ sơ kênh): agent content creator
+chuyên nghiệp cho Sky Diamond, chạy chung luồng Tiến hành/Pause với
+Agent Marketing.
+
+- Cấu hình từng fanpage: đối tượng, giọng viết, mục tiêu riêng, chỉ tiêu
+  bài/tuần mặc định 3, lịch đăng, Duyệt trước khi đăng / Tự đăng,
+  Tự chạy hằng tuần, chế độ thử.
+- Chỗ thêm link bài mẫu, folder mẫu, link Drive và link page/bài đối thủ;
+  link đối thủ được kiểm tra truy cập thật, lỗi thì ghi rõ nguồn lỗi.
+- Quét thư mục tư liệu trên PC qua trình duyệt, chống trùng theo nội dung
+  file, tổ chức theo ca khách hàng kèm quyền sử dụng hình.
+- Bấm Tiến hành: Marketing giao việc cho Sky Content Creator lập kế hoạch
+  tuần — đề xuất 6 ý tưởng từ tư liệu thật, chọn 3 bài khác nhau, viết
+  caption hoàn chỉnh gắn đúng ảnh/video, xếp lịch, đăng theo chế độ đã
+  chọn, lưu kho chống trùng.
+- Lễ/chiến dịch nhìn trước 4 tuần; gần lễ ưu tiên tư liệu mùa lễ và kiểm
+  tra hạn ưu đãi trước giờ đăng.
+- Quy tắc viết: dùng đúng "Lấy da dư mỡ mí dưới", không bịa feedback hay
+  mốc hồi phục, CTA ưu đãi chỉ khi chiến dịch còn hiệu lực.
+- Pause chặn bài chờ gửi; mất mạng giữa chừng chuyển Cần kiểm tra để đối
+  soát với Facebook trước khi thử lại, tránh đăng trùng.
+
+Để đăng thật lên fanpage, thêm fanpage trong Cấu hình, quét thư mục tư
+liệu, thêm link mẫu và đối thủ, nhập Page ID + token đăng bài rồi tắt
+chế độ thử. Chưa có token thì tool hiện đúng Chưa kết nối.
+
 ## Cập nhật từ GitHub
 
 Repo: `duytruongt/muse-company`, nhánh `main`, phiên bản hiện tại xem trong
